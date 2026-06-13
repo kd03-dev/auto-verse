@@ -1,0 +1,53 @@
+# ===== Python / FastAPI backend =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Environment / secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Node / React / Vite frontend =====
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Database backups =====
+*.bak
+
+# ===== Editor / OS =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
