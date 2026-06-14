@@ -26,9 +26,9 @@ export default function CarCard({ car }) {
       className="bg-white rounded-lg shadow-card hover:shadow-card-hover transition-shadow duration-200 overflow-hidden flex flex-col"
     >
       <div className="h-44 bg-surface-alt flex items-center justify-center overflow-hidden">
-        {brandImages[car.brand.name] ? (
+        {(car.image_url || brandImages[car.brand.name]) ? (
           <img
-            src={brandImages[car.brand.name]}
+            src={car.image_url || brandImages[car.brand.name]}
             alt={`${car.brand.name} ${car.model}`}
             className="w-full h-full object-cover"
           />
